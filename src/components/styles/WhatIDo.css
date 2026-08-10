@@ -34,7 +34,8 @@
 }
 .what-box-in {
   flex-direction: column;
-  height: 500px;
+  min-height: 560px;
+  height: auto;
   margin-left: 200px;
   position: relative;
   display: none;
@@ -206,7 +207,11 @@
 }
 .what-content-in {
   height: 100%;
-  overflow: hidden;
+  overflow-y: auto;
+  scrollbar-width: none;
+}
+.what-content-in::-webkit-scrollbar {
+  display: none;
 }
 .what-content-in h5 {
   font-weight: 300;

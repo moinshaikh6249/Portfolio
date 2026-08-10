@@ -8,8 +8,9 @@
   opacity: 1;
   height: auto;
   margin: auto;
-  margin-bottom: 250px;
-  padding: 120px 0px;
+  margin-bottom: 120px;
+  padding: 160px 0px 80px 0px;
+  scroll-margin-top: 140px;
 }
 
 .career-section h2 {
@@ -160,10 +161,9 @@
 }
 @media only screen and (max-width: 1025px) {
   .career-section {
-    padding: 70px 0px;
-    padding-top: 220px;
-    margin-top: -200px;
-    margin-bottom: 0;
+    padding: 120px 0px 60px 0px;
+    margin-top: 0px;
+    margin-bottom: 40px;
   }
 }
 @media only screen and (max-width: 900px) {
@@ -214,3 +214,59 @@
     justify-content: left;
   }
 }
+
+.certifications-block {
+  margin-top: 80px;
+  width: 100%;
+}
+
+.certifications-heading {
+  font-size: 28px;
+  font-weight: 500;
+  color: #ffffff;
+  margin-bottom: 25px;
+  text-align: center;
+  font-family: "Geist", sans-serif;
+}
+
+.certifications-heading span {
+  color: var(--accentColor, #c481ff);
+  font-weight: 300;
+}
+
+.certifications-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 20px;
+  width: 100%;
+}
+
+.certification-card {
+  background: rgba(20, 16, 24, 0.7);
+  border: 1px solid rgba(196, 129, 255, 0.25);
+  border-radius: 12px;
+  padding: 20px;
+  backdrop-filter: blur(5px);
+  transition: all 0.3s ease;
+}
+
+.certification-card:hover {
+  border-color: #c481ff;
+  transform: translateY(-3px);
+  box-shadow: 0 8px 25px rgba(157, 78, 221, 0.2);
+}
+
+.certification-card h4 {
+  margin: 0 0 8px 0;
+  font-size: 16px;
+  color: #c481ff;
+  font-weight: 600;
+}
+
+.certification-card p {
+  margin: 0;
+  font-size: 14px;
+  color: rgba(255, 255, 255, 0.8);
+  line-height: 1.4;
+}
+

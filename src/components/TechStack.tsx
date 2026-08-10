@@ -207,6 +207,63 @@ const TechStack = () => {
           <N8AO color="#0f002c" aoRadius={2} intensity={1.15} />
         </EffectComposer>
       </Canvas>
+
+      <div className="tech-categories section-container">
+        <div className="tech-cat-grid">
+          <div className="tech-cat-box">
+            <h3>DATA ANALYTICS</h3>
+            <div className="tech-cat-tags">
+              <span>SQL</span>
+              <span>Microsoft Excel</span>
+              <span>Power BI</span>
+              <span>Data Analysis</span>
+              <span>Data Visualization</span>
+              <span>Statistics</span>
+              <span>Business Intelligence</span>
+            </div>
+          </div>
+
+          <div className="tech-cat-box">
+            <h3>PROGRAMMING</h3>
+            <div className="tech-cat-tags">
+              <span>Java</span>
+              <span>JavaScript</span>
+            </div>
+          </div>
+
+          <div className="tech-cat-box">
+            <h3>WEB DEVELOPMENT</h3>
+            <div className="tech-cat-tags">
+              <span>React.js</span>
+              <span>Next.js</span>
+              <span>HTML</span>
+              <span>CSS</span>
+              <span>Tailwind CSS</span>
+              <span>Node.js</span>
+              <span>Express.js</span>
+            </div>
+          </div>
+
+          <div className="tech-cat-box">
+            <h3>DATABASES</h3>
+            <div className="tech-cat-tags">
+              <span>MySQL</span>
+              <span>MongoDB</span>
+              <span>Firebase</span>
+              <span>Cloud Firestore</span>
+            </div>
+          </div>
+
+          <div className="tech-cat-box">
+            <h3>TOOLS</h3>
+            <div className="tech-cat-tags">
+              <span>Git</span>
+              <span>GitHub</span>
+              <span>Power BI</span>
+            </div>
+          </div>
+        </div>
+      </div>
     </div>
   );
 };

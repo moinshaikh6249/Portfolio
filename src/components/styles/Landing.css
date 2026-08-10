@@ -356,3 +356,80 @@ h2.landing-info-h2 {
     font-size: 75px;
   }
 }
+
+.landing-pills {
+  margin-top: 10px;
+  font-size: 15px;
+  color: var(--accentColor, #c481ff);
+  font-family: "Geist", sans-serif;
+  letter-spacing: 1px;
+}
+
+.landing-pills span {
+  color: #ffffff;
+  font-weight: 500;
+}
+
+.landing-support-line {
+  margin-top: 12px;
+  font-size: 14px;
+  line-height: 1.5;
+  color: rgba(255, 255, 255, 0.7);
+  max-width: 480px;
+}
+
+.landing-cta-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 20px;
+  align-items: center;
+}
+
+.landing-cta-btn {
+  padding: 10px 20px;
+  border-radius: 30px;
+  font-size: 14px;
+  font-weight: 500;
+  text-decoration: none;
+  transition: all 0.3s ease;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.landing-cta-primary {
+  background-color: #9d4edd;
+  color: #ffffff;
+  box-shadow: 0 4px 15px rgba(157, 78, 221, 0.4);
+}
+
+.landing-cta-primary:hover {
+  background-color: #b565f0;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(157, 78, 221, 0.6);
+}
+
+.landing-cta-secondary {
+  border: 1.5px solid rgba(196, 129, 255, 0.6);
+  color: #ffffff;
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(5px);
+}
+
+.landing-cta-secondary:hover {
+  border-color: #c481ff;
+  background: rgba(196, 129, 255, 0.2);
+  transform: translateY(-2px);
+}
+
+.landing-cta-link {
+  color: var(--accentColor, #c481ff);
+  text-decoration: underline;
+  padding: 8px 12px;
+}
+
+.landing-cta-link:hover {
+  color: #ffffff;
+}
+

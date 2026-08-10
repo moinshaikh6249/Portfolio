@@ -284,18 +284,23 @@
   width: 100%;
   transform: translateY(-50%);
   color: var(--backgroundColor);
-  font-size: 60px;
+  font-size: clamp(28px, 4vw, 54px);
+  line-height: 1.2;
   font-weight: 600;
   text-transform: uppercase;
+  overflow: hidden;
+  pointer-events: none;
 }
 .loading-marquee span {
-  padding: 0px 50px;
+  padding: 0px 30px;
   position: relative;
+  display: inline-block;
+  white-space: nowrap;
 }
 .loading-marquee span::before {
   content: "";
-  width: 20px;
-  height: 20px;
+  width: 12px;
+  height: 12px;
   background-color: var(--backgroundColor);
   position: absolute;
   top: 50%;
@@ -342,7 +347,7 @@
     left: 70px;
   }
   .loading-marquee {
-    font-size: 100px;
+    font-size: clamp(40px, 5vw, 64px);
   }
 }
 @media only screen and (min-width: 500px) {

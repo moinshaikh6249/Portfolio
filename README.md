@@ -53,7 +53,7 @@ Any usage, extraction, or redistribution of that avatar from my live website is 
 
 ---
 
-![Protfolio-Preview](https://moin-shaikh-portfolio.vercel.app/)
+![Protfolio-Preview](https://moin-shaikh-portfolio.vercel.app)
 
 ---
 
